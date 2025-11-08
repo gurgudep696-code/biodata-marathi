@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Playfair+Display:wght@600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Noto Sans Devanagari', sans-serif;
+  color: #2c2c2c;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Lord Ganesha Background */
+#background {
+  position: fixed;
+  inset: 0;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/3/32/Ganpati_High_Resolution_Frame_Image.jpg') center/cover fixed;
+  z-index: -2;
+  opacity: 0.35;
+  filter: blur(1px) brightness(1.1);
+}
+
+/* overlay blur */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(6px);
+  z-index: -1;
+}
+
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 40px 50px;
+  background: rgba(255,255,255,0.88);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255, 215, 140, 0.6);
+}
+
+.title h1 {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  color: #b44b00;
+  margin-bottom: 10px;
+}
+
+.divider {
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(90deg, #d08b3d, #ffcf70, #d08b3d);
+  border-radius: 2px;
+  margin: 0 auto 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.96);
+  border-radius: 16px;
+  padding: 25px 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.25s ease;
+}
+.card:hover { transform: translateY(-3px); }
+
+h2 {
+  color: #b84b12;
+  border-left: 5px solid #e6b36a;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+ul {list-style: none; padding: 0; margin: 0;}
+ul li {
+  padding: 6px 0;
+  font-size: 1.05rem;
+  border-bottom: 1px dashed rgba(0,0,0,0.05);
+}
+ul li strong {
+  color: #000;
+  min-width: 150px;
+  display: inline-block;
+}
+.sublist {
+  list-style-type: circle;
+  margin-left: 40px;
+  color: #444;
+}
+
+/* full-page image layout */
+.photo-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.95);
+  margin-bottom: 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+}
+.photo-page img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease;
+}
+.photo-page img:hover { transform: scale(1.03); }
+
+.fade-in { animation: fadeIn 1.2s ease; }
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
